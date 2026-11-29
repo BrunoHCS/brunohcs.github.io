@@ -39,7 +39,7 @@ python3 -m http.server 8000
 
    ```bash
    git init
-   git add index.html blog.html apoie.html 404.html README.md _headers assets css js posts estudos
+   git add index.html blog.html apoie.html privacidade.html 404.html ads.txt README.md _headers assets css js posts estudos
    git commit -m "feat: primeira versão do site"
    git branch -M main
    git remote add origin git@github.com:SEU-USUARIO/SEU-REPO.git
@@ -107,7 +107,7 @@ As cores ficam em `css/style.css`, nos blocos `[data-theme='dark']` e `[data-the
 - As páginas não definem CSP. O AdSense recomenda uma CSP estrita com nonce aleatório por resposta; GitHub Pages não gera esse nonce por ser hospedagem estática. A integração do AdSense não está ativa no repositório.
 - Se a hospedagem mudar para um servidor capaz de gerar nonce por resposta, configure a CSP estrita e aplique o mesmo nonce a todos os scripts, conforme a documentação atual do AdSense.
 - Ao adicionar outros recursos externos, revise a política de privacidade e os cabeçalhos da hospedagem.
-- Depois de criar a conta AdSense, publique o `ads.txt` na raiz apenas com os dados fornecidos pela conta; não há identificador de publisher disponível para gerar esse arquivo agora.
+- O `ads.txt` está publicado na raiz do site em [https://brunohcs.github.io/ads.txt](https://brunohcs.github.io/ads.txt) e declara o Google como vendedor autorizado, com o ID de publisher `pub-1212849269478012`.
 - Depois de comprar o domínio, configure-o em _Settings → Pages_, ajuste o DNS conforme as instruções do GitHub e ative _Enforce HTTPS_. O domínio ainda não foi definido, então não há `CNAME` no repositório. Atualize também as URLs `canonical` e `og:url` dos posts e do modelo, que hoje apontam para `brunohcs.github.io`.
 
 **Faça no GitHub (não dá para fazer via código)**
